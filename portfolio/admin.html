@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BYD Bank — Admin Dashboard Preview</title><link rel="stylesheet" href="preview.css"></head>
+<body>
+<div class="admin-shell">
+  <aside class="sidebar" aria-label="Admin navigation">
+    <div class="brand"><div class="brand-icon">▥</div><div><strong>BYD Bank</strong><small>Management System</small></div></div>
+    <a class="side-link active" href="#dashboard"><span class="ico">▦</span><span class="text">Dashboard</span></a>
+    <a class="side-link" href="#accounts"><span class="ico">▣</span><span class="text">Accounts</span></a>
+    <a class="side-link" href="#transactions"><span class="ico">⇄</span><span class="text">Transactions</span></a>
+    <a class="side-link" href="#savings"><span class="ico">◈</span><span class="text">Savings</span></a>
+    <a class="side-link" href="#loan"><span class="ico">▤</span><span class="text">Loan</span></a>
+    <a class="side-link" href="#faq"><span class="ico">ⓘ</span><span class="text">FAQs</span></a>
+    <a class="side-link" href="#admins"><span class="ico">♙</span><span class="text">Admins</span></a>
+    <a class="side-link" href="#profile"><span class="ico">◉</span><span class="text">Profile</span></a>
+    <a class="side-link side-bottom" href="#logout"><span class="ico">↪</span><span class="text">Logout</span></a>
+  </aside>
+  <main class="admin-main" id="dashboard">
+    <header class="page-top"><div><h1>Dashboard</h1><p>Welcome back! Here's what's happening with your bank today.</p></div><span class="demo">Sample data</span></header>
+    <div class="admin-grid">
+      <div class="card stat"><div class="stat-icon blue">♧</div><div class="label">Total Customers</div><div class="value">1,284</div></div>
+      <div class="card stat"><div class="stat-icon purple">◉</div><div class="label">Pending Accounts</div><div class="value">18</div></div>
+      <div class="card stat"><div class="stat-icon green">⇄</div><div class="label">Total Transactions</div><div class="value">8,492</div></div>
+      <div class="card stat"><div class="stat-icon orange">▤</div><div class="label">Pending Loans</div><div class="value">12</div></div>
+    </div>
+    <div class="admin-lower">
+      <section class="card panel"><div class="panel-heading"><h2>Account Balances</h2></div><div class="deposit-label">Total Bank Deposits</div><div class="deposit-value">₱18,456,920.75</div><div class="balance-split"><div><span class="small muted">Savings Accounts</span><strong>1,284</strong></div><div><span class="small muted">Admin Accounts</span><strong>6</strong></div></div></section>
+      <section class="card panel" id="transactions"><div class="panel-heading"><h2>Recent Transactions</h2><a href="#transactions">View All</a></div>
+        <div class="transaction"><span class="ticon green">↓</span><div class="who"><strong>Cash In</strong><small>Maria Santos</small></div><span class="amount positive">+₱12,500.00</span></div>
+        <div class="transaction"><span class="ticon purple">↗</span><div class="who"><strong>Send Money</strong><small>Daniel Reyes</small></div><span class="amount negative">−₱3,250.00</span></div>
+        <div class="transaction"><span class="ticon green">↓</span><div class="who"><strong>Received Money</strong><small>Andrea Cruz</small></div><span class="amount positive">+₱8,000.00</span></div>
+        <div class="transaction"><span class="ticon orange">↑</span><div class="who"><strong>Cash Out</strong><small>Jose Mendoza</small></div><span class="amount negative">−₱1,500.00</span></div>
+      </section>
+    </div>
+    <section class="card panel admin-table" id="accounts"><div class="table-head"><div><h2>Recent Accounts</h2><p>Customer account activity</p></div><span class="small muted">Showing 4 accounts</span></div>
+      <table><thead><tr><th>Account</th><th>Customer</th><th>Type</th><th>Balance</th><th>Status</th></tr></thead><tbody>
+        <tr><td class="account">BYD-100284</td><td>Maria Santos</td><td>Savings</td><td>₱48,750.00</td><td><span class="badge approved">Approved</span></td></tr>
+        <tr><td class="account">BYD-100285</td><td>Daniel Reyes</td><td>Savings</td><td>₱24,180.50</td><td><span class="badge approved">Approved</span></td></tr>
+        <tr><td class="account">BYD-100286</td><td>Andrea Cruz</td><td>Savings</td><td>₱82,640.25</td><td><span class="badge pending">Pending</span></td></tr>
+        <tr><td class="account">BYD-100287</td><td>Jose Mendoza</td><td>Savings</td><td>₱16,320.00</td><td><span class="badge approved">Approved</span></td></tr>
+      </tbody></table>
+    </section>
+  </main>
+</div>
+<script src="preview.js"></script>
+</body></html>
